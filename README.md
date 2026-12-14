@@ -42,7 +42,7 @@ The GitHub repository contains:
 - citation and licensing metadata;
 - SHA-256 integrity manifests.
 
-The large telemetry/evidence payload is assigned to the DOI-bearing dataset repository. The eight planned transport bundles are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`; those archives are not part of this GitHub update package.
+The large telemetry/evidence payload is intended for the dataset's Zenodo record. The eight planned transport bundles are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`; they have not yet been created or uploaded and are not part of this GitHub update package.
 
 See also:
 
