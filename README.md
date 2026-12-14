@@ -58,7 +58,7 @@ See also:
 
 ## Malware distribution
 
-**No raw ransomware executable is distributed in this repository or the planned public dataset payload.**
+**The Zenodo dataset payload excludes raw ransomware executables; the GitHub repository likewise contains none.**
 
 Cryptographic identities, family assignments and experimental metadata are retained so independently and lawfully obtained artifacts can be verified. The published telemetry dataset can be analysed without acquiring or executing ransomware.
 
