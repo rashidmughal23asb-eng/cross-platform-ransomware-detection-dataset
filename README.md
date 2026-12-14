@@ -81,7 +81,6 @@ Affiliation: Department of Computer Sciences & IT, Faculty of Information Techno
 - GitHub repository: https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset
 - Dataset concept DOI: https://doi.org/10.5281/zenodo.24288522
 - Previous published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
-- A version-specific DOI for dataset version 1.1.0 will be linked after that Zenodo version is published.
 
 ## Licensing
 
@@ -105,4 +104,4 @@ Ransomware preflight packages retain their `preflight_runs` paths. These folder 
 
 ## Zenodo dataset publication
 
-The GitHub repository release 1.1.0 is complete. It contains the authoritative 100-run dataset indexes, reproducibility materials, documentation, and integrity manifests. Zenodo dataset publication is the next, separate publication phase. The stable dataset concept DOI remains https://doi.org/10.5281/zenodo.24288522; Zenodo will assign/record the version-specific DOI when that dataset version is published.
+The GitHub repository release 1.1.0 is complete. It contains the authoritative 100-run dataset indexes, reproducibility materials, documentation, and integrity manifests. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522.
