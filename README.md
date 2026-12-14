@@ -103,6 +103,6 @@ Successful benign preflight evidence remains under the documented source paths:
 
 Ransomware preflight packages retain their `preflight_runs` paths. These folder names describe the retained source layout; they do not change the 100-run official population.
 
-## Zenodo data bundles
+## Zenodo dataset publication
 
 The GitHub repository release 1.1.0 is complete. It contains the authoritative 100-run dataset indexes, reproducibility materials, documentation, and integrity manifests. Zenodo dataset publication is the next, separate publication phase. The stable dataset concept DOI remains https://doi.org/10.5281/zenodo.24288522; Zenodo will assign/record the version-specific DOI when that dataset version is published.

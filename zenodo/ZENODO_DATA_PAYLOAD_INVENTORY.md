@@ -2,13 +2,13 @@
 
 ## Purpose
 
-This document specifies the data payload bundles for the separate Zenodo dataset publication phase. The GitHub repository release 1.1.0 is complete and does not include the large telemetry bundles; they are assembled and verified as part of the Zenodo publication step described below.
+This document defines the payload bundle layout for the separate Zenodo dataset-publication phase. GitHub repository release 1.1.0 is complete and does not include the large telemetry archives; those belong to the Zenodo deposit. Assembly, integrity verification, and deposit of the bundles are handled in that separate Zenodo phase.
 
 ## Release design
 
 Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte telemetry/evidence dataset is assigned to eight transport bundles. The GitHub source package contains documentation, lightweight manifests, reproducibility code and checksums only; it does not contain the large telemetry archives.
 
-## Planned Zenodo transport bundles
+## Zenodo transport bundle layout
 
 | Bundle | Dataset root (relative to campaign root) | Content |
 |---|---|---|
