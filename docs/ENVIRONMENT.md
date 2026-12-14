@@ -36,7 +36,7 @@ Retained production and audit scripts explicitly reference:
 
 **Windows PowerShell 5.1**
 
-A retained qualification receipt also records:
+A retained environment receipt also records:
 
 - host Python 3.12
 - capstone 5.0.7
