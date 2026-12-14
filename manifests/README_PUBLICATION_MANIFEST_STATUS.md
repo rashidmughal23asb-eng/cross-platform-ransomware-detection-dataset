@@ -10,6 +10,8 @@ preserved as historical provenance rather than rewritten after execution.
 
 They must therefore **not** be interpreted as the current campaign status.
 
+The GitHub repository release 1.1.0 is complete. These preserved `PENDING` values are historical provenance only; they are not live tasks, do not indicate missing official runs, and do not indicate an incomplete GitHub update.
+
 ## Final campaign state
 
 The completed publication dataset contains:

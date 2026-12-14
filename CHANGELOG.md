@@ -9,6 +9,7 @@
 - Reconciled `DATASET_PACKAGE_INDEX.csv` with the 100-row official outcome index while retaining the 20 ransomware preflight entries.
 - Regenerated the root GitHub SHA-256 inventory and corrected the script-package checksum entry for `src/sample_selection/README.md`.
 - Added a standard-library repository verifier and GitHub Actions workflow to validate tracked-file coverage, SHA-256 digests, audit records and dataset-index counts.
+- Clarified that `PENDING` labels retained in frozen pre-execution design manifests are historical provenance, not current campaign or GitHub release status.
 - Updated the public README, data dictionary, methodology, provenance and Zenodo payload inventory to use consistent dataset-level terminology.
 - Added a concise path-normalisation note for legacy receipt paths; the canonical public Ubuntu paths are `official_runs`.
 - Preserved the existing GitHub repository URL, dataset concept DOI and previously published v1.0.0 DOI. The GitHub repository version identifies the reproducibility package independently from the Zenodo dataset version.
