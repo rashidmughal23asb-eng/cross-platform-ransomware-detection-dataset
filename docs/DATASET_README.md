@@ -2,8 +2,7 @@
 
 ## Scope
 
-The dataset contains the accepted evidence from a frozen 100-run
-cross-platform ransomware-detection experiment.
+The dataset contains the accepted evidence from a frozen 100-run cross-platform ransomware-detection experiment.
 
 ### Official population
 
@@ -12,10 +11,9 @@ cross-platform ransomware-detection experiment.
 - 20 Windows ransomware runs
 - 20 Ubuntu ransomware runs
 
-Total: 100 accepted official runs.
+Total: **100 accepted official runs**.
 
-Successful preflight/qualification evidence is retained separately and is
-not counted as official campaign observations.
+Successful preflight evidence is retained separately and is not counted as official campaign observations.
 
 ## Directory authorities
 
@@ -26,15 +24,16 @@ not counted as official campaign observations.
 - `05_UBUNTU/RANSOMWARE/preflight_runs`
 - `05_UBUNTU/RANSOMWARE/official_runs`
 
-Successful benign preflights:
+Successful benign preflight evidence:
 
 - `02_WINDOWS/BENIGN/qualification/endurance_v28`
 - `03_UBUNTU/BENIGN/qualification/endurance_v28`
 
+The authoritative list of the 100 official packages is `manifests/PUBLICATION_100_OFFICIAL_RUN_INDEX.csv`.
+
 ## Evidence model
 
-Each official run is preserved as a self-contained evidence package.
-Depending on OS and experiment type, packages contain combinations of:
+Each official run is preserved as a self-contained evidence package. Depending on OS and experiment type, packages contain combinations of:
 
 - run result/summary;
 - package manifest;
@@ -47,8 +46,7 @@ Depending on OS and experiment type, packages contain combinations of:
 - compressed native telemetry;
 - package/full-verification reports.
 
-Exact package contents are authoritative through the package manifests and
-release SHA-256 inventory rather than this narrative document.
+Exact package contents are authoritative through the package manifests and release SHA-256 inventory rather than this narrative document.
 
 ## Windows telemetry
 
@@ -56,36 +54,23 @@ Windows observations use Sysmon and Procmon evidence.
 
 ## Ubuntu telemetry
 
-Ubuntu observations use bpftrace and auditd evidence.
-
-The accepted Ubuntu ransomware packages retain event-level `bpftrace.csv`
-and audit logs. A post-campaign replay-sufficiency audit established that
-the 20 Ubuntu ransomware packages retain a deterministic monotonic time base
-and can construct cumulative causal prefixes for seconds 1 through 10
-without sample re-execution.
+Ubuntu observations use bpftrace and auditd evidence. The accepted Ubuntu ransomware packages retain event-level `bpftrace.csv` and audit logs.
 
 ## Canary corpus
 
 A common 236-file corpus is used for controlled exposure.
 
-Canary modification is not required for a valid run. Different ransomware
-families can legitimately interact with different numbers of canary files.
-
-`0/236` therefore means only that no canary impact was observed; it does
-not imply absence of ransomware behavior.
+Canary modification is not required for a valid run. Different ransomware families can legitimately interact with different numbers of canary files. `0/236` therefore means only that no canary impact was observed; it does not imply absence of ransomware behaviour.
 
 ## Malware files
 
-Raw ransomware binaries are not part of the public dataset.
-
-Malware identity is represented using cryptographic hashes, family metadata,
-frozen invocation contracts and official execution receipts.
+Raw ransomware binaries are not part of the public dataset. Malware identity is represented using cryptographic hashes, family metadata, frozen invocation contracts and official execution receipts.
 
 ## Intended uses
 
 Suitable uses include:
 
-- read-only behavioral analysis;
+- read-only behavioural analysis;
 - Detector V2 replay;
 - cross-platform telemetry research;
 - early-detection experiments;
@@ -95,9 +80,15 @@ Suitable uses include:
 
 ## Restrictions
 
-The dataset must not be interpreted as authorization to acquire, transfer
-or execute malware. Researchers recreating malware-handling stages are
-responsible for their own authorization, isolation, legal compliance and
-institutional ethics requirements.
+The dataset must not be interpreted as authorisation to acquire, transfer or execute malware. Researchers recreating malware-handling stages are responsible for their own authorisation, isolation, legal compliance and institutional ethics requirements.
 
+## Public terminology
 
+The term **preflight** is used for successful quality-control runs performed before the official campaign. The current Ubuntu official packages are located under the canonical `official_runs` directories. Historical internal path values embedded in immutable receipts do not create additional public dataset versions; see `PATH_MIGRATION.md`.
+
+## Repository and persistent identifier
+
+- GitHub repository: {repo_url}
+- Dataset concept DOI: https://doi.org/{concept_doi}
+- Previous published dataset version (1.0.0): https://doi.org/{previous_version_doi}
+- Dataset version documented by this candidate: 1.1.0; its version-specific DOI will be added after Zenodo publication.

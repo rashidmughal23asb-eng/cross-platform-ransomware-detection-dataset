@@ -1,13 +1,12 @@
 ﻿cff-version: 1.2.0
 message: "If you use this dataset or reproducibility package, please cite it."
-title: "Cross-Platform Ransomware Detection Campaign: A 100-Run Windows-Ubuntu Behavioral Telemetry Dataset"
+title: "Cross-Platform Ransomware Detection Campaign: A 100-Run Windows-Ubuntu Behavioural Telemetry Dataset"
 type: dataset
 authors:
   - family-names: "Mughal"
     given-names: "Muhammad Rashid"
     affiliation: "Department of Computer Sciences & IT, Faculty of Information Technology, The University of Lahore, Sargodha Campus"
-version: "1.0.0"
-doi: "10.5281/zenodo.24288523"
+version: "1.1.0"
+doi: "10.5281/zenodo.24288522"
 repository-code: "https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset"
-url: "https://doi.org/10.5281/zenodo.24288523"
-
+url: "https://doi.org/10.5281/zenodo.24288522"

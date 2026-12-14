@@ -1,0 +1,10 @@
+﻿"Bundle","DatasetRoot"
+"01_windows_benign_preflight.tar","02_WINDOWS\BENIGN\qualification\endurance_v28"
+"02_windows_benign_official.tar","02_WINDOWS\BENIGN\official_runs"
+"03_ubuntu_benign_preflight.tar","03_UBUNTU\BENIGN\qualification\endurance_v28"
+"04_ubuntu_benign_official.tar","03_UBUNTU\BENIGN\official_runs"
+"05_windows_ransomware_preflight.tar","04_WINDOWS\RANSOMWARE\preflight_runs"
+"06_windows_ransomware_official.tar","04_WINDOWS\RANSOMWARE\official_runs"
+"07_ubuntu_ransomware_preflight.tar","05_UBUNTU\RANSOMWARE\preflight_runs"
+"08_ubuntu_ransomware_official.tar","05_UBUNTU\RANSOMWARE\official_runs"
+
