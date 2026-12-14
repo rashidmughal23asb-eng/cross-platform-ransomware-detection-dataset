@@ -37,4 +37,4 @@ Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte tele
 - No raw ransomware executable is part of these bundles.
 - Malware identity is represented using cryptographic hashes, family metadata, frozen invocation contracts and official execution receipts.
 - The bundles are not created in this GitHub update candidate.
-- The existing dataset concept DOI is `https://doi.org/{concept_doi}`. The previously published v1.0.0 version DOI is `https://doi.org/{previous_version_doi}`. A v1.1.0 version-specific DOI will be added after publication.
+- The existing dataset concept DOI is `https://doi.org/10.5281/zenodo.24288522`. The previously published v1.0.0 version DOI is `https://doi.org/10.5281/zenodo.24288523`. A v1.1.0 version-specific DOI will be added after publication.

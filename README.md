@@ -4,7 +4,7 @@ This repository provides the reproducibility code, documentation, manifests and 
 
 ## Release version
 
-**1.1.0** — GitHub repository update v1.1.0: merged/current. Zenodo v1.1.0 dataset publication: pending (version-specific DOI null; 8 bundles planned, not created or uploaded).
+**1.1.0** — GitHub repository release (reproducibility package). This is the GitHub repository version, distinct from the dataset's Zenodo publication versions. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522; previously published dataset version v1.0.0: https://doi.org/10.5281/zenodo.24288523.
 
 ## Dataset composition
 

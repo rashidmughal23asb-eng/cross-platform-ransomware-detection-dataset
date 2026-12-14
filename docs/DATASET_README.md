@@ -88,7 +88,7 @@ The term **preflight** is used for successful quality-control runs performed bef
 
 ## Repository and persistent identifier
 
-- GitHub repository: {repo_url}
-- Dataset concept DOI: https://doi.org/{concept_doi}
-- Previous published dataset version (1.0.0): https://doi.org/{previous_version_doi}
+- GitHub repository: https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset
+- Dataset concept DOI: https://doi.org/10.5281/zenodo.24288522
+- Previous published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
 - Dataset version documented by this candidate: 1.1.0; its version-specific DOI will be added after Zenodo publication.
