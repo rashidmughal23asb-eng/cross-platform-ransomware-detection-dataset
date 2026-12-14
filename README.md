@@ -1,10 +1,10 @@
-﻿# Cross-Platform Ransomware Detection Campaign: A 100-Run Windows-Ubuntu Behavioural Telemetry Dataset
+# Cross-Platform Ransomware Detection Campaign: A 100-Run Windows-Ubuntu Behavioural Telemetry Dataset
 
 This repository provides the reproducibility code, documentation, manifests and publication metadata for a frozen 100-run cross-platform ransomware-detection experiment on Windows and Ubuntu.
 
 ## Release version
 
-**1.1.0** — GitHub repository release (reproducibility package). This is the GitHub repository version, distinct from the dataset's Zenodo publication versions. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522; previously published dataset version v1.0.0: https://doi.org/10.5281/zenodo.24288523.
+**1.1.0** — completed GitHub repository release (reproducibility package). This is the GitHub repository version, distinct from the dataset's Zenodo publication versions. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522; previously published dataset version v1.0.0: https://doi.org/10.5281/zenodo.24288523.
 
 ## Dataset composition
 
@@ -42,7 +42,7 @@ The GitHub repository contains:
 - citation and licensing metadata;
 - SHA-256 integrity manifests.
 
-The large telemetry/evidence payload is assigned to the DOI-bearing dataset repository. The eight transport bundles for the separate Zenodo publication phase are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`; those archives are not part of this GitHub repository release 1.1.0.
+The large telemetry/evidence payload is managed through the DOI-bearing dataset record and is not stored in ordinary Git history. The eight archive roots and their expected contents are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`.
 
 See also:
 
@@ -101,7 +101,3 @@ Successful benign preflight evidence remains under the documented source paths:
 - `03_UBUNTU/BENIGN/qualification/endurance_v28`
 
 Ransomware preflight packages retain their `preflight_runs` paths. These folder names describe the retained source layout; they do not change the 100-run official population.
-
-## Zenodo dataset publication
-
-The GitHub repository release 1.1.0 is complete. It contains the authoritative 100-run dataset indexes, reproducibility materials, documentation, and integrity manifests. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522.

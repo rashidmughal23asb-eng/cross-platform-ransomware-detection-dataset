@@ -1,4 +1,4 @@
-﻿# Release Structure
+# Release Structure
 
 ## GitHub repository
 
@@ -36,8 +36,10 @@ Recommended DOI-bearing dataset content:
 
 The GitHub release should cite the dataset DOI.
 
-The dataset record should link back to the exact tagged GitHub software
-release used for analysis.
+The dataset record should link back to the exact GitHub commit (and a tag,
+when available) used for analysis.
 
-Both releases should identify the same publication/version label.
-
+The GitHub repository version identifies the reproducibility package; the
+Zenodo version identifies the dataset payload. Treat them as independent
+version identifiers and cross-link the exact published versions without
+assuming they are identical.

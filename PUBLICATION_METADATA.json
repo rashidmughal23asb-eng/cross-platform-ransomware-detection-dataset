@@ -1,4 +1,4 @@
-﻿{
+{
   "title": "Cross-Platform Ransomware Detection Campaign: A 100-Run Windows-Ubuntu Behavioural Telemetry Dataset",
   "author_given": "Muhammad Rashid",
   "author_family": "Mughal",
@@ -10,7 +10,6 @@
   "previous_version_doi": "10.5281/zenodo.24288523",
   "version_specific_doi": null,
   "release_version": "1.1.0",
-  "candidate_stage": "github_update_merged_current",
   "official_runs_total": 100,
   "benign_runs": 60,
   "ransomware_runs": 40,
@@ -21,5 +20,9 @@
   "preflight_ransomware_packages": 20,
   "zenodo_payload_bundles_planned": 8,
   "zenodo_payload_bundles_created": false,
-  "raw_malware_distributed": false
+  "raw_malware_distributed": false,
+  "release_scope": "github_repository",
+  "repository_release_status": "complete",
+  "zenodo_dataset_status": "published_version_1_0_0",
+  "zenodo_next_version_status": "awaiting_new_official_ubuntu_runs_and_dataset_refresh"
 }

@@ -1,4 +1,4 @@
-﻿# Dataset README
+# Dataset README
 
 ## Scope
 
@@ -91,4 +91,5 @@ The term **preflight** is used for successful quality-control runs performed bef
 - GitHub repository: https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset
 - Dataset concept DOI: https://doi.org/10.5281/zenodo.24288522
 - Previous published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
-- Dataset version documented by this release: 1.1.0; its version-specific DOI will be added after Zenodo publication.
+- GitHub repository release (reproducibility package): 1.1.0
+- Latest published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523

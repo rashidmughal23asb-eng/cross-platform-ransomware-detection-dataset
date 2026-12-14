@@ -1,5 +1,7 @@
 # 100-run campaign manifest (ransomware phase)
 
+> **Historical pre-execution record (2026-11-12):** This document preserves the frozen design-manifest state at the time of its D-118 reconciliation. Its references to 40 ransomware rows as `PENDING` and 0 official slots consumed describe that earlier pre-execution state only. They are not the current publication outcome. The current accepted campaign population is recorded in `PUBLICATION_100_OFFICIAL_RUN_INDEX.csv` (100 accepted official runs) and `PUBLICATION_20_RANSOMWARE_PREFLIGHT_INDEX.csv` (20 accepted preflight packages). Do not use this historical design note as the current campaign-status authority.
+
 Target fixed by `DECISIONS.md` D-036: **100 official runs** = 60 benign (complete, all PASS)
 + 40 ransomware (pending, 0 official slots consumed). These files are host-only artefacts:
 generating and re-pointing them touched no VM, no sample and no evidence file.

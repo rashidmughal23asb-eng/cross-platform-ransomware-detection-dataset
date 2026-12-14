@@ -2,11 +2,11 @@
 
 ## Purpose
 
-This document defines the payload bundle layout for the separate Zenodo dataset-publication phase. GitHub repository release 1.1.0 is complete and does not include the large telemetry archives; those belong to the Zenodo deposit. Assembly, integrity verification, and deposit of the bundles are handled in that separate Zenodo phase.
+This document specifies the payload bundle layout and integrity requirements for the DOI-bearing dataset record. The GitHub repository release 1.1.0 is complete and contains the reproducibility code, manifests, documentation and repository integrity records. Large telemetry archives are managed outside ordinary Git history.
 
 ## Release design
 
-Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte telemetry/evidence dataset is assigned to eight transport bundles. The GitHub source package contains documentation, lightweight manifests, reproducibility code and checksums only; it does not contain the large telemetry archives.
+Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte telemetry/evidence dataset is organized into eight transport bundles. The GitHub repository contains documentation, lightweight manifests, reproducibility code and checksums; large telemetry archives are not stored in Git history.
 
 ## Zenodo transport bundle layout
 
@@ -36,5 +36,5 @@ Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte tele
 
 - No raw ransomware executable is part of these bundles.
 - Malware identity is represented using cryptographic hashes, family metadata, frozen invocation contracts and official execution receipts.
-- The bundles are produced in the separate Zenodo publication phase, not in the GitHub repository release 1.1.0.
-- The existing dataset concept DOI is `https://doi.org/10.5281/zenodo.24288522`. The previously published v1.0.0 version DOI is `https://doi.org/10.5281/zenodo.24288523`. A v1.1.0 version-specific DOI will be added after publication.
+- The bundle table is the archive-layout specification; the archive files themselves are dataset payloads, not Git repository files.
+- The existing dataset concept DOI is `https://doi.org/10.5281/zenodo.24288522`. The previously published v1.0.0 version DOI is `https://doi.org/10.5281/zenodo.24288523`. Version-specific identifiers are authoritative on their corresponding published Zenodo version records.
