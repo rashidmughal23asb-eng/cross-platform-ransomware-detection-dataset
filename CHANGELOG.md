@@ -8,6 +8,7 @@
 - Rebuilt `manifests/PUBLICATION_100_OFFICIAL_RUN_INDEX.csv` from the current publication outcome records supplied with this release.
 - Reconciled `DATASET_PACKAGE_INDEX.csv` with the 100-row official outcome index while retaining the 20 ransomware preflight entries.
 - Regenerated the root GitHub SHA-256 inventory and corrected the script-package checksum entry for `src/sample_selection/README.md`.
+- Added a standard-library repository verifier and GitHub Actions workflow to validate tracked-file coverage, SHA-256 digests, audit records and dataset-index counts.
 - Updated the public README, data dictionary, methodology, provenance and Zenodo payload inventory to use consistent dataset-level terminology.
 - Added a concise path-normalisation note for legacy receipt paths; the canonical public Ubuntu paths are `official_runs`.
 - Preserved the existing GitHub repository URL, dataset concept DOI and previously published v1.0.0 DOI. The GitHub repository version identifies the reproducibility package independently from the Zenodo dataset version.
@@ -17,6 +18,6 @@
 - Windows official run entries and the frozen production scripts.
 - Frozen pre-execution design manifests and their historical status documentation.
 - Existing licensing and source-authority structure.
-- The previously published `audits/` directory. It is not duplicated in this update archive and must remain in the existing GitHub repository when the update is applied.
+- Preserved all 11 existing audit records under `audits/`; they remain present in the resulting repository and are covered by the root SHA-256 inventory. The overlay package does not duplicate inherited audit evidence.
 
 This changelog records the completed GitHub reproducibility-package release. Large telemetry/evidence archives are not stored in ordinary Git history; the README retains the existing dataset concept DOI and previously published v1.0.0 DOI.

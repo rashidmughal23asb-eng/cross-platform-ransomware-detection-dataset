@@ -68,7 +68,9 @@ The frozen scripts are retained for provenance. Some scripts preserve original l
 
 ## Integrity
 
-The root `GITHUB_RELEASE_SHA256.csv` lists the repository files covered by the release checksum inventory. The nested script-specific manifests provide additional checks for their respective source packages. The root manifest excludes itself; the existing `audits/` directory from the previous public repository must be retained when applying this update.
+The root `GITHUB_RELEASE_SHA256.csv` records the exact byte size and SHA-256 digest for every tracked repository file except the manifest itself. All 11 audit records under `audits/` are preserved in this repository and included in the inventory.
+
+Verify a clean clone with `python tools/verify_release.py`. The standard-library verifier checks file coverage, byte counts, SHA-256 digests, the 100-run official index, the 120-entry package inventory, the 20 preflight records and the audit inventory.
 
 ## Author
 

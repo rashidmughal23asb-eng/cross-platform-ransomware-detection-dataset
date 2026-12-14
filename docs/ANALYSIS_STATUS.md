@@ -1,5 +1,5 @@
 # Analysis Status
 
-This GitHub repository release documents the completed 100-run campaign dataset and its reproducibility authorities.
+This repository release documents the accepted 100-run campaign dataset and its reproducibility authorities.
 
-The final thesis Detector V2 analysis is a subsequent research stage. The evidence dataset is suitable for read-only replay/analysis, but this repository does not claim that the final thesis Detector V2 results have already been completed or published.
+The repository's publication scope is the dataset, evidence indexes, provenance, documentation and reproducibility package. Detector development, external-dataset qualification and sandboxed process-containment design are maintained as separate thesis research workstreams; this dataset release does not present itself as the final detector or containment software release.
