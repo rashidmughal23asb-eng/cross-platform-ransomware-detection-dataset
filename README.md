@@ -4,7 +4,7 @@ This repository provides the reproducibility code, documentation, manifests and 
 
 ## Release version
 
-**1.1.0** — GitHub update candidate.
+**1.1.0** — GitHub repository update v1.1.0: merged/current. Zenodo v1.1.0 dataset publication: pending (version-specific DOI null; 8 bundles planned, not created or uploaded).
 
 ## Dataset composition
 

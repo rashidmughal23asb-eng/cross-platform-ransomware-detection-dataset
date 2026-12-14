@@ -10,7 +10,7 @@
   "previous_version_doi": "10.5281/zenodo.24288523",
   "version_specific_doi": null,
   "release_version": "1.1.0",
-  "candidate_stage": "github_update_candidate_pushed_pending_review",
+  "candidate_stage": "github_update_merged_current",
   "official_runs_total": 100,
   "benign_runs": 60,
   "ransomware_runs": 40,

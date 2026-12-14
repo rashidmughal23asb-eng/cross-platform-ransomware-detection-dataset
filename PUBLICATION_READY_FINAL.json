@@ -1,7 +1,7 @@
 ﻿{
   "generated": "2026-12-14",
   "release_version": "1.1.0",
-  "release_stage": "github_update_candidate_pushed_pending_review",
+  "release_stage": "github_update_merged_current",
   "github_package_ready_for_upload": true,
   "github_repository_url": "https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset",
   "official_runs": 100,

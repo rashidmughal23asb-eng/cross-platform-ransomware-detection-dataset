@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.1.0 — GitHub update candidate (branch pushed for review)
+## v1.1.0 — GitHub repository update v1.1.0: merged/current (Zenodo v1.1.0 dataset publication pending)
 
 ### Changes from the published v1.0.0 repository
 
