@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document inventories the data payload bundles planned for the Zenodo dataset deposit. The bundles are not created or uploaded as part of the GitHub update candidate; they are listed so the release engineer can prepare and verify them in the next publication phase.
+This document specifies the data payload bundles for the separate Zenodo dataset publication phase. The GitHub repository release 1.1.0 is complete and does not include the large telemetry bundles; they are assembled and verified as part of the Zenodo publication step described below.
 
 ## Release design
 
@@ -36,5 +36,5 @@ Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte tele
 
 - No raw ransomware executable is part of these bundles.
 - Malware identity is represented using cryptographic hashes, family metadata, frozen invocation contracts and official execution receipts.
-- The bundles are not created in this GitHub update candidate.
+- The bundles are produced in the separate Zenodo publication phase, not in the GitHub repository release 1.1.0.
 - The existing dataset concept DOI is `https://doi.org/10.5281/zenodo.24288522`. The previously published v1.0.0 version DOI is `https://doi.org/10.5281/zenodo.24288523`. A v1.1.0 version-specific DOI will be added after publication.

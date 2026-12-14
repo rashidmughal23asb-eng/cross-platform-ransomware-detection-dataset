@@ -42,7 +42,7 @@ The GitHub repository contains:
 - citation and licensing metadata;
 - SHA-256 integrity manifests.
 
-The large telemetry/evidence payload is assigned to the DOI-bearing dataset repository. The eight planned transport bundles are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`; those archives are not part of this GitHub update package.
+The large telemetry/evidence payload is assigned to the DOI-bearing dataset repository. The eight transport bundles for the separate Zenodo publication phase are documented in `zenodo/ZENODO_BUNDLE_PLAN.csv` and `zenodo/ZENODO_DATA_PAYLOAD_INVENTORY.md`; those archives are not part of this GitHub repository release 1.1.0.
 
 See also:
 
@@ -105,4 +105,4 @@ Ransomware preflight packages retain their `preflight_runs` paths. These folder 
 
 ## Zenodo data bundles
 
-The eight transport bundles are planned but are not created or uploaded by this GitHub update. The Zenodo deposit should be prepared and verified as a separate release step. The concept DOI above remains the stable dataset identifier; the version-specific DOI will be recorded after publication.
+The GitHub repository release 1.1.0 is complete. It contains the authoritative 100-run dataset indexes, reproducibility materials, documentation, and integrity manifests. Zenodo dataset publication is the next, separate publication phase. The stable dataset concept DOI remains https://doi.org/10.5281/zenodo.24288522; Zenodo will assign/record the version-specific DOI when that dataset version is published.
