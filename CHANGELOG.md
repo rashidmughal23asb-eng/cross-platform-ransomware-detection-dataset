@@ -1,5 +1,11 @@
 # Changelog
 
+## Dataset publication synchronization — 16 December 2026
+
+- Zenodo dataset v1.1.0 was published on 15 December 2026: https://doi.org/10.5281/zenodo.25222837.
+- Updated version-specific citation, publication status and repository integrity metadata. The concept DOI and v1.0.0 DOI remain unchanged.
+- No experimental data, indexes, or detector logic were changed.
+
 ## v1.1.0 — GitHub repository release (complete)
 
 ### Changes from the published v1.0.0 repository

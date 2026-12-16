@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "release_version": "1.1.0",
   "github_repository_url": "https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset",
   "official_runs": 100,
@@ -9,16 +9,15 @@
   "windows_ransomware": 20,
   "ubuntu_ransomware": 20,
   "root_sha256_manifest": "GITHUB_RELEASE_SHA256.csv",
-  "root_manifest_entries": 152,
+  "root_manifest_entries": 154,
   "dataset_concept_doi": "10.5281/zenodo.24288522",
   "previous_version_doi": "10.5281/zenodo.24288523",
-  "version_specific_doi": null,
+  "version_specific_doi": "10.5281/zenodo.25222837",
   "raw_malware_distributed": false,
   "release_scope": "github_repository",
   "github_repository_release_complete": true,
   "github_repository_integrity_verified": true,
-  "zenodo_latest_published_dataset_version": "1.0.0",
-  "zenodo_next_dataset_version": "1.1.0",
-  "zenodo_version_1_1_0_published": false,
-  "zenodo_version_1_1_0_doi": null
+  "zenodo_latest_published_dataset_version": "1.1.0",
+  "zenodo_version_1_1_0_published": true,
+  "zenodo_version_1_1_0_doi": "10.5281/zenodo.25222837"
 }

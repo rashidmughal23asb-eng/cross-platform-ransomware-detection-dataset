@@ -4,7 +4,7 @@ This repository provides the reproducibility code, documentation, manifests and 
 
 ## Release version
 
-**1.1.0** — completed GitHub repository release (reproducibility package). This is the GitHub repository version, distinct from the dataset's Zenodo publication versions. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522; previously published dataset version v1.0.0: https://doi.org/10.5281/zenodo.24288523.
+**1.1.0** — completed GitHub repository release (reproducibility package). This is the GitHub repository version, distinct from the dataset's Zenodo publication versions. Stable dataset concept DOI: https://doi.org/10.5281/zenodo.24288522; previously published dataset version v1.0.0: https://doi.org/10.5281/zenodo.24288523. Latest published dataset version v1.1.0 (15 December 2026): https://doi.org/10.5281/zenodo.25222837.
 
 ## Dataset composition
 
@@ -82,6 +82,7 @@ Affiliation: Department of Computer Sciences & IT, Faculty of Information Techno
 
 - GitHub repository: https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset
 - Dataset concept DOI: https://doi.org/10.5281/zenodo.24288522
+- Latest published dataset version (1.1.0): https://doi.org/10.5281/zenodo.25222837
 - Previous published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
 
 ## Licensing

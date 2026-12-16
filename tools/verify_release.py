@@ -194,7 +194,13 @@ def verify_release_metadata() -> None:
     check(readiness.get("dataset_concept_doi") == "10.5281/zenodo.24288522", "readiness metadata preserves the concept DOI")
 
     citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8-sig")
-    check('doi: "10.5281/zenodo.24288522"' in citation, "citation metadata uses the stable concept DOI")
+    check(metadata.get("version_specific_doi") == "10.5281/zenodo.25222837", "publication metadata records the v1.1.0 DOI")
+    check(metadata.get("zenodo_dataset_status") == "published_version_1_1_0", "dataset publication status is current")
+    check(readiness.get("zenodo_version_1_1_0_published") is True, "readiness records published dataset v1.1.0")
+    check(readiness.get("zenodo_version_1_1_0_doi") == "10.5281/zenodo.25222837", "readiness records the v1.1.0 DOI")
+    check('doi: "10.5281/zenodo.25222837"' in citation, "citation metadata uses the exact published version DOI")
+    check('value: "10.5281/zenodo.24288522"' in citation, "citation preserves the stable concept DOI")
+    check('value: "10.5281/zenodo.24288523"' in citation, "citation preserves the previous version DOI")
 
 
 def main() -> int:

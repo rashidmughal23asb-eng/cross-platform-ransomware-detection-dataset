@@ -21,7 +21,11 @@ Per `RELEASE_STRUCTURE.md` and `ZENODO_BUNDLE_PLAN.csv`, the multi-gigabyte tele
 | 07_ubuntu_ransomware_preflight.tar | `05_UBUNTU\RANSOMWARE\preflight_runs` | 10 Ubuntu ransomware successful preflight packages |
 | 08_ubuntu_ransomware_official.tar | `05_UBUNTU\RANSOMWARE\official_runs` | 20 Ubuntu ransomware official run packages |
 
-## Bundle creation procedure
+## Published dataset v1.1.0
+
+Published on 15 December 2026 at https://doi.org/10.5281/zenodo.25222837. The published release consists of the eight TAR bundles above and two checksum manifests, `ARCHIVE_SHA256.csv` and `SOURCE_FILE_SHA256.csv`. These manifests accompany the dataset on Zenodo.
+
+## Historical bundle creation procedure (planning provenance)
 
 1. Package each dataset root into a TAR archive, preserving original internal relative paths and file bytes.
 2. Verify every scientific source file against `DATASET_RELEASE_SHA256.csv` in `FINAL_DATASET_RELEASE_METADATA/`.

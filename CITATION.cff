@@ -7,6 +7,14 @@ authors:
     given-names: "Muhammad Rashid"
     affiliation: "Department of Computer Sciences & IT, Faculty of Information Technology, The University of Lahore, Sargodha Campus"
 version: "1.1.0"
-doi: "10.5281/zenodo.24288522"
+doi: "10.5281/zenodo.25222837"
+date-released: "2026-12-15"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24288522"
+    description: "Concept DOI for all dataset versions"
+  - type: doi
+    value: "10.5281/zenodo.24288523"
+    description: "Previous dataset version 1.0.0"
 repository-code: "https://github.com/rashidmughal23asb-eng/cross-platform-ransomware-detection-dataset"
-url: "https://doi.org/10.5281/zenodo.24288522"
+url: "https://doi.org/10.5281/zenodo.25222837"

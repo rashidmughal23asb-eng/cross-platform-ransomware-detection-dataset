@@ -92,4 +92,4 @@ The term **preflight** is used for successful quality-control runs performed bef
 - Dataset concept DOI: https://doi.org/10.5281/zenodo.24288522
 - Previous published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
 - GitHub repository release (reproducibility package): 1.1.0
-- Latest published dataset version (1.0.0): https://doi.org/10.5281/zenodo.24288523
+- Latest published dataset version (1.1.0): https://doi.org/10.5281/zenodo.25222837
